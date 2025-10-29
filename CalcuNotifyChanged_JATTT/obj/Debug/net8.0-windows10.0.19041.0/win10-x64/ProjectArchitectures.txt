@@ -1,0 +1,1 @@
+C:\Users\Javi\Documents\Ejercicios PSeInt\VisualStudioJavi\CalcuNotifyChanged_JATTT\CalcuNotifyChanged_JATTT\CalcuNotifyChanged_JATTT.csproj;x64

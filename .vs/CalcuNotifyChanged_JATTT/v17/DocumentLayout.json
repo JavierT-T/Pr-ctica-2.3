@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|c:\\users\\javi\\desktop\\maui_jatt\\calcunotifychanged_jattt\\calcunotifychanged_jattt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|solutionrelative:calcunotifychanged_jattt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|c:\\users\\javi\\desktop\\maui_jatt\\calcunotifychanged_jattt\\calcunotifychanged_jattt\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|solutionrelative:calcunotifychanged_jattt\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|c:\\users\\javi\\desktop\\maui_jatt\\calcunotifychanged_jattt\\calcunotifychanged_jattt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{598DB84F-4C21-4254-B656-DC26B6C26467}|CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT.csproj|solutionrelative:calcunotifychanged_jattt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalcuNotifyChanged_JATTT\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPage.xaml.cs",
+              "RelativeToolTip": "CalcuNotifyChanged_JATTT\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:37:35.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPageViewModel.cs",
+              "RelativeDocumentMoniker": "CalcuNotifyChanged_JATTT\\MainPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPageViewModel.cs",
+              "RelativeToolTip": "CalcuNotifyChanged_JATTT\\MainPageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:35:18.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CalcuNotifyChanged_JATTT\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Javi\\Desktop\\MAUI_JATT\\CalcuNotifyChanged_JATTT\\CalcuNotifyChanged_JATTT\\MainPage.xaml",
+              "RelativeToolTip": "CalcuNotifyChanged_JATTT\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T19:23:18.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
